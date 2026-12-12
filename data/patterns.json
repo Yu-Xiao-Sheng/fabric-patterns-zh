@@ -1,8 +1,8 @@
 {
  "upstream_repo": "danielmiessler/Fabric",
- "upstream_commit": "0d8f539ba6861731a7cfe6b3a8665b10cde66a5d",
- "upstream_commit_date": "2026-12-09",
- "synced_at": "2026-12-10",
+ "upstream_commit": "6ab69def7d2e632f6e72ac8c08e4cb048975aaa6",
+ "upstream_commit_date": "2026-12-12",
+ "synced_at": "2026-12-12",
  "count": 268,
  "patterns": [
   {
